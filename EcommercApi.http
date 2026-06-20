@@ -1,0 +1,6 @@
+@EcommercApi_HostAddress = http://localhost:5264
+
+GET {{EcommercApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
